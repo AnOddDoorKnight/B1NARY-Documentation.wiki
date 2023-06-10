@@ -11,7 +11,7 @@ Other dialogue
 
 Additionally, most lines will simply allow the stream of lines be continued until it hits the non-passable line. Something like Speakers and Expressions will be freely skipped within the same frame, while Speaking or standard lines will not. For commands, it will show a special override in its documentation.
 
-### Standard Lines
+# Standard Lines
 
 This is simply just simple text that characters on-screen talks about. Think of it as subtitles.
 
@@ -24,7 +24,7 @@ Cringe
 ```
 
 
-### Speakers 
+# Speakers 
 
 Whenever you activate a character in script via a command which is later on mentioned, you will need to assign them to actually let them speak. Typically assigning their name with some specialized speech boxes and allowing their voice to be controlled with its built-in voice assigning feature, along with setting the selected setting on internally. 
 
@@ -55,7 +55,7 @@ What's with that face?
 
 Speaker1 says some unforgivable war crimes, and this greatly displeases Speaker2, and this displays an angry expression. But because the script simply changes the emotion when Speaker2 is changed, it will not stop until it switches back to Speaker1, where speaker1 will be surprised and say the next line.
 
-### Expressions
+# Expressions
 
 This emits a special command with different syntax that typically exclusively just changes the current speaker's expression.
 
@@ -66,7 +66,7 @@ Speaker1::
 
 This changes the speaker named `Speaker1`'s expression with `Happy`. 
 
-### Commands
+# Commands
 
 For most things, this is your bread and butter for what is going on the screen. You can do basic things like changing commands, or do more fancy stuff like pushing buttons or causing some special popups that the player has to interact with to progress. 
 
@@ -78,7 +78,7 @@ Using the player's current saved data, it will set an on/off switch named `boolN
 
 
 
-### Blocks
+# Blocks
 For using stuff like booleans and conditions to make the story different based on how players answer questions and choices, you will need to understand blocks. Blocks in B1NARY has a starting line, 1 starting bracket and 1 ending bracket, with additional lines of text in the middle. The basic blocks that you are typically given with is the If block and the Choice block.
 
 An If Block looks like this:
