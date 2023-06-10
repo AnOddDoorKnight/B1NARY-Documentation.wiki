@@ -80,7 +80,7 @@ Using the player's current saved data, it will set an on/off switch named `boolN
 
 
 
-# Blocks
+### Blocks
 For using stuff like booleans and conditions to make the story different based on how players answer questions and choices, you will need to understand blocks. Blocks in B1NARY has a starting line, 1 starting bracket and 1 ending bracket, with additional lines of text in the middle. The basic blocks that you are typically given with is the If block and the Choice block.
 
 An If Block looks like this:
@@ -94,11 +94,3 @@ An If Block looks like this:
 ```
 
 using the boolean provided earlier that is stored in the player's save file or data, it will try to change the speaker and say the line.
-
-### If Block
-
-text
-
-### Choice Block
-
-text
