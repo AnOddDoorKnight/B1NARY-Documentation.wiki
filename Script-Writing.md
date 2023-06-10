@@ -1,5 +1,3 @@
-# The Basics
-
 Script-writing in B1NARY's engine revolves a main thing: It is per line-by-line basis. This means that if you put a next line, it will be treated as a different line, similar to something like python.
 
 Taking a look at this, it should look like:
